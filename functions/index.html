@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Restaurant Order System</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+    background:#f4f6f9;
+    padding:20px;
+}
+
+.container{
+    display:flex;
+    gap:20px;
+}
+
+.sidebar{
+    width:300px;
+    background:white;
+    padding:20px;
+    border-radius:12px;
+    box-shadow:0 0 15px rgba(0,0,0,0.1);
+    height:fit-content;
+}
+
+.sidebar h2{
+    text-align:center;
+    margin-bottom:15px;
+    color:#28a745;
+}
+
+.history-card{
+    background:#f8f9fa;
+    padding:12px;
+    border-radius:10px;
+    margin-bottom:10px;
+    cursor:pointer;
+    border:1px solid #ddd;
+    transition:0.3s;
+}
+
+.history-card:hover{
+    background:#e9ecef;
+    transform:translateY(-2px);
+}
+
+.history-card h4{
+    color:#28a745;
+    margin-bottom:5px;
+}
+
+.main{
+    flex:1;
+}
+
+button{
+    padding:12px 25px;
+    border:none;
+    border-radius:8px;
+    background:#28a745;
+    color:white;
+    font-size:18px;
+    cursor:pointer;
+}
+
+button:hover{
+    background:#218838;
+}
+
+.receipt{
+    width:100%;
+    max-width:650px;
+    margin-top:20px;
+    background:white;
+    border-radius:12px;
+    padding:25px;
+    box-shadow:0 0 15px rgba(0,0,0,0.15);
+}
+
+.receipt h2{
+    text-align:center;
+    color:#28a745;
+}
+
+.info{
+    margin-top:15px;
+}
+
+.item{
+    margin-top:15px;
+    padding:12px;
+    border:1px solid #ddd;
+    border-radius:8px;
+    background:#fafafa;
+}
+
+.item h3{
+    margin-bottom:10px;
+}
+
+.item p{
+    margin:5px 0;
+}
+
+.summary{
+    margin-top:20px;
+    text-align:right;
+}
+
+.summary h2{
+    color:#e63946;
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <div class="sidebar">
+        <h2>Order History</h2>
+        <div id="history"></div>
+    </div>
+
+    <div class="main">
+        <button onclick="createOrder()">Create Order</button>
+
+        <div id="result">
+            <div class="receipt">
+                <h2>Welcome</h2>
+                <p style="text-align:center;margin-top:10px;">
+                    Click "Create Order" to generate a new bill.
+                </p>
+            </div>
+        </div>
+    </div>
+
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>
